@@ -12,7 +12,7 @@ Personal portfolio for Luis Colon, a full-stack software engineer and UI/UX desi
 - Professional experience and résumé-backed career highlights
 - Categorized technical skills with mobile carousel controls
 - Selected client and personal work
-- Shareable CheatDoc and Chivito case studies
+- Shareable DevMarks and Chivito case studies
 - Persistent English/Spanish language switch
 - Search and social-sharing metadata with `Person` structured data
 - Direct email, LinkedIn, and WhatsApp contact options
