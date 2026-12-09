@@ -5,7 +5,7 @@ const spanish = {
   "Work": "Proyectos",
   "Contact": "Contacto",
   "Hello, I am": "Hola, soy",
-  "Full Stack Software Engineer & UI/UX Designer": "Ingeniero de software full stack y diseñador UI/UX",
+  "Full Stack Software Engineer & UI/UX Developer": "Ingeniero de software full stack y desarrollador UI/UX",
   "My Portfolio": "Ver proyectos",
   "Contact Me": "Contáctame",
   "Years building production software": "Años desarrollando software en producción",
